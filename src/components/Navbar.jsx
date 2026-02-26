@@ -10,7 +10,7 @@ const Navbar = () => {
     const {openSignIn} = useClerk()
 
   return (
-    <div className='border border-b-gray-200 fixed z-10 w-full backdrop-blur-2xl flex justify-between items-center py-4 px-4 sm:px-20 xl:px-32'>
+    <div className='fixed z-10 w-full backdrop-blur-2xl flex justify-between items-center py-4 px-4 sm:px-20 xl:px-32'>
         <img src={assets.logo} alt="logo" className='w-32 sm:w-44 cursor-pointer' onClick={()=> navigate('/')}/>
 
         {
